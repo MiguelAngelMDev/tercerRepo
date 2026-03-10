@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: tercerRepo
+Version: 0.1.0
+Summary: Un paquete pip simple de saludo
+Home-page: https://github.com/MiguelAngelMDev/tercerRepo
+Author: Miguel Angel
+Author-email: miguelangelmf1624@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: summary
